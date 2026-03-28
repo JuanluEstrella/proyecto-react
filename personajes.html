@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personajes | Rick and Morty Explorer</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.development.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.development.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0b0c10; color: white; }
+    .volver {
+      position: fixed; top: 20px; left: 20px; z-index: 200;
+      color: #97ce4c; text-decoration: none; font-weight: 700;
+      background: #1f2833; padding: 8px 16px; border-radius: 20px;
+      font-size: 0.9rem; border: 1px solid #97ce4c;
+    }
+    .volver:hover { background: #97ce4c; color: #0b0c10; }
+  </style>
+</head>
+<body>
+  <a class="volver" href="index.html">← Volver</a>
+  <div id="root"></div>
+  <script type="text/babel" src="personajes.js"></script>
+</body>
+</html>

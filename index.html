@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rick and Morty Explorer - React</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0b0c10;
+      padding: 48px 24px;
+    }
+    .cabecera { text-align: center; margin-bottom: 48px; }
+    .cabecera h1 { font-size: 2.6rem; color: #97ce4c; text-shadow: 0 0 20px rgba(151,206,76,0.4); margin-bottom: 10px; letter-spacing: 2px; }
+    .cabecera p { color: #aaa; font-size: 1rem; }
+    .nav { display: flex; justify-content: center; gap: 16px; margin-bottom: 48px; flex-wrap: wrap; }
+    .nav a { display: block; background: #1f2833; border: 2px solid #97ce4c; color: #97ce4c; text-decoration: none; border-radius: 12px; padding: 20px 32px; font-size: 1rem; font-weight: 700; letter-spacing: 1px; transition: background 0.2s, transform 0.1s; }
+    .nav a:hover { background: #97ce4c; color: #0b0c10; transform: translateY(-3px); }
+    .nav a .icono { display: block; font-size: 2rem; margin-bottom: 8px; text-align: center; }
+    footer { text-align: center; margin-top: 64px; color: #555; font-size: 0.85rem; }
+    footer a { color: #97ce4c; }
+  </style>
+</head>
+<body>
+  <div class="cabecera">
+    <h1>🛸 Rick and Morty Explorer</h1>
+    <p>Versión React — Explora el universo de Rick and Morty</p>
+  </div>
+  <nav class="nav">
+    <a href="personajes.html">
+      <span class="icono">👾</span>
+      Personajes
+    </a>
+    <a href="favoritos.html">
+      <span class="icono">⭐</span>
+      Favoritos
+    </a>
+  </nav>
+  <footer>Basado en la <a href="https://rickandmortyapi.com/">Rick and Morty API</a></footer>
+</body>
+</html>
